@@ -8,6 +8,7 @@ FILES
 RUN ON WINDOWS
 1. Extract this ZIP into a folder.
 2. Double-click run_local.bat.
+3. If you dont have python, It downloads it for you. Wait for it to download and Double click run_local.bat again.
 3. Open http://localhost:8000 in your browser.
 4. Keep the black command window open while using the website.
 
