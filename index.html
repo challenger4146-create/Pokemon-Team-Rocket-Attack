@@ -64,7 +64,7 @@ footer{text-align:center;color:#8d7d72;font-size:11px;margin:20px 0 6px}
 </header>
 
 <section id="home" class="screen active">
-  <img class="art" src="assets/title.png" alt="Pokémon: Team Rocket Attack title artwork">
+  <img class="art" src="Assets/title.png" alt="Pokémon: Team Rocket Attack title artwork">
   <div class="panel">
     <h1>Pokémon: Team Rocket Attack</h1>
     <p>Welcome, recruit. Complete each investigation task to access the next stage. Correct answers are required to move forward.</p>
@@ -78,7 +78,7 @@ footer{text-align:center;color:#8d7d72;font-size:11px;margin:20px 0 6px}
 </section>
 
 <section id="goal" class="screen">
-  <img class="art" src="assets/cyber-goal.png" alt="Cyber Goal screen artwork">
+  <img class="art" src="Assets/cyber-goal.png" alt="Cyber Goal screen artwork">
   <div class="panel">
     <h2>CYBER GOAL // EVIDENCE ARCHIVE</h2>
     <p>Review the three evidence files below. Open each file before beginning the investigation tasks.</p>
@@ -91,7 +91,7 @@ footer{text-align:center;color:#8d7d72;font-size:11px;margin:20px 0 6px}
 </section>
 
 <section id="task" class="screen">
-  <img id="taskArt" class="art" src="assets/task-1.png" alt="Task artwork">
+  <img id="taskArt" class="art" src="Assets/task-1.png" alt="Task artwork">
   <div class="panel">
     <div class="muted" id="taskKicker">INVESTIGATION // TASK 1 OF 6</div>
     <h2 id="taskTitle">TASK 1</h2>
@@ -132,7 +132,7 @@ const EMAILJS_PUBLIC_KEY = "lxE9H0p2lVfSY1waY";
 const tasks = {
   1: {
     title:"NETWORK TRACE",
-    image:"assets/task-1.png",
+    image:"Assets/task-1.png",
     intro:"Use the traffic evidence to identify the target host, its IP address, and the recorded time.",
     questions:[
       {id:"1-1",label:"What is the website hostname?",answer:"celadon-game-corner.test"},
@@ -142,7 +142,7 @@ const tasks = {
   },
   2: {
     title:"LOGIN INVESTIGATION",
-    image:"assets/task-2.png",
+    image:"Assets/task-2.png",
     intro:"Review the login behavior and identify the SQL injection type and the affected part of the application.",
     questions:[
       {id:"2-1",label:"What type of SQL injection is demonstrated?",answer:"Boolean-based SQL injection",answers:["Boolean-based SQL injection","Boolean based SQL injection","Boolean SQL injection","Boolean SQLi","Boolean-based SQLi","tautology"]},
@@ -151,7 +151,7 @@ const tasks = {
   },
   3: {
     title:"EVIDENCE IDENTIFICATION",
-    image:"assets/task-3.png",
+    image:"Assets/task-3.png",
     intro:"Use steganography to complete the following questions.",
     questions:[
       {id:"3-1",label:"What image in the website has something hidden?",answer:"Giovanni image",answers:["Giovanni image","Image of Giovanni","Picture of Giovanni","Giovanni","A picture of Giovanni","The Giovanni picture","Giovanni's image"]},
@@ -160,7 +160,7 @@ const tasks = {
   },
   4: {
     title:"CREDENTIAL ANALYSIS",
-    image:"assets/task-4.png",
+    image:"Assets/task-4.png",
     intro:"Compare the Encrypted password in the evidence and identify the requested values.",
     questions:[
       {id:"4-1",label:"Enter the first required password.",answer:"MzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzAgMzEgMzAgMzAgMzEgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzEgMzAgMzAgMjAgMzAgMzEgMzEgMzEgMzAgMzEgMzEgMzAgMjAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMzEgMjAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMzA="},
@@ -170,7 +170,7 @@ const tasks = {
   },
   5: {
     title:"ARCHIVE RECOVERY",
-    image:"assets/task-5.png",
+    image:"Assets/task-5.png",
     intro:"Use the recovered archive details to provide the two requested key values.",
     questions:[
       {id:"5-1",label:"Enter the first key.",answer:"12/24/1999Silver"},
@@ -179,7 +179,7 @@ const tasks = {
   },
   6: {
     title:"PROJECT MEWTWO DOSSIER",
-    image:"assets/task-6.png",
+    image:"Assets/task-6.png",
     intro:"Submit the encryption method, the subject name, and the complete unencrypted message (put it into a text to one line converter then copy and paste it).",
     questions:[
       {id:"6-1",label:"What encryption method is identified?",answer:"AES"},
