@@ -111,7 +111,7 @@ footer{text-align:center;color:#8d7d72;font-size:11px;margin:20px 0 6px}
     <h1>MISSION COMPLETE</h1>
     <p>All six investigation tasks have been completed. The Kanto operation is closed.</p>
     <p class="muted" id="completeName"></p>
-    <h2 id="finalScore">FINAL SCORE: 0 / 520</h2>
+    <h2 id="finalScore">FINAL SCORE: 0 / 510</h2>
     <p class="muted" id="scoreBreakdown"></p>
     <div class="actions"><button class="btn secondary" onclick="resetProgress()">RESET THIS BROWSER'S PROGRESS</button></div>
   </div>
@@ -133,39 +133,40 @@ const tasks = {
   1: {
     title:"NETWORK TRACE",
     image:"Assets/task-1.png",
-    intro:"Use the traffic evidence to identify the target host, its IP address, and the recorded time.",
+    intro:"Use the given site to find the logs of the site.",
     questions:[
-      {id:"1-1",label:"What is the website hostname?",answer:"celadon-game-corner.test"},
-      {id:"1-2",label:"What IP address is associated with the website?",answer:"192.0.2.97"},
-      {id:"1-3",label:"What is the recorded timestamp?",answer:"07:40:23"}
+      {id:"1-1",label:"What method do you use to find the logs?",answer:["deep packet inspection","DPI"]},
+      {id:"1-2",label:"What is the exact name of the logs file?",answer:"Celedon_City_Gov_logs"},
     ]
   },
   2: {
-    title:"LOGIN INVESTIGATION",
+    title:"NETWORK TRACE",
     image:"Assets/task-2.png",
-    intro:"Review the login behavior and identify the SQL injection type and the affected part of the application.",
+    intro:"Use the logs to find something related to the celadon game corner.",
     questions:[
-      {id:"2-1",label:"What type of SQL injection is demonstrated?",answer:"Boolean-based SQL injection",answers:["Boolean-based SQL injection","Boolean based SQL injection","Boolean SQL injection","Boolean SQLi","Boolean-based SQLi","tautology"]},
-      {id:"2-2",label:"Which part of the website is affected?",answer:"The login query",answers:["The login query","Login query","The SQL login query","SQL login query","The login SQL query","Login SQL query","The authentication query","Authentication query","The login authentication query","Login authentication query","The query used for login","The website login query","The login process","The login system","The website authentication system","The SQL query used by the login form","The query that checks the username and password"]}
+      {id:"2-1",label:"What is the website hostname?",answer:"challenger4146-create.github.io/Celadon-Game-corner/"},
+      {id:"2-2",label:"What IP address is associated with the website?",answer:"192.0.2.97"},
+      {id:"2-3",label:"What is the recorded timestamp?",answer:"07:40:23"}
     ]
   },
   3: {
-    title:"EVIDENCE IDENTIFICATION",
+    title:"LOGIN INVESTIGATION",
     image:"Assets/task-3.png",
-    intro:"Use steganography to complete the following questions.",
+    intro:"Review the login behavior and identify the SQL injection type and the affected part of the application.",
     questions:[
-      {id:"3-1",label:"What image in the website has something hidden?",answer:"Giovanni image",answers:["Giovanni image","Image of Giovanni","Picture of Giovanni","Giovanni","A picture of Giovanni","The Giovanni picture","Giovanni's image"]},
-      {id:"3-2",label:"What did you find in the image?",answer:"logs",answers:["logs","The logs","Traffic logs","Internet traffic logs","Website logs","Network logs","The traffic logs","The website traffic logs","Celedon Game Corner Logs"]}
+      {id:"3-1",label:"What type of SQL injection is demonstrated?",answer:"Boolean-based SQL injection",answers:["Boolean-based SQL injection","Boolean based SQL injection","Boolean SQL injection","Boolean SQLi","Boolean-based SQLi","tautology"]},
+      {id:"3-2",label:"Which part of the website is affected?",answer:"The login query",answers:["The login query","Login query","The SQL login query","SQL login query","The login SQL query","Login SQL query","The authentication query","Authentication query","The login authentication query","Login authentication query","The query used for login","The website login query","The login process","The login system","The website authentication system","The SQL query used by the login form","The query that checks the username and password"]}
     ]
   },
   4: {
-    title:"CREDENTIAL ANALYSIS",
+    title:"EVIDENCE IDENTIFICATION",
     image:"Assets/task-4.png",
-    intro:"Compare the Encrypted password in the evidence and identify the requested values.",
+    intro:"Use steganography and log analysis to complete the following questions.",
     questions:[
-      {id:"4-1",label:"Enter the first required password.",answer:"MzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzAgMzEgMzAgMzAgMzEgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzEgMzAgMzAgMjAgMzAgMzEgMzEgMzEgMzAgMzEgMzEgMzAgMjAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMzEgMjAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMzA="},
-      {id:"4-2",label:"Enter the second required password.",answer:"MzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMjAgMzAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMjAgMzAgMzAgMzEgMzAgMzEgMzEgMzEgMzEgMjAgMzAgMzAgMzEgMzEgMzAgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzAgMzEgMzAgMzAgMzEgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzAgMzAgMzEgMjAgMzAgMzEgMzEgMzAgMzEgMzEgMzAgMzAgMjAgMzAgMzEgMzEgMzEgMzAgMzEgMzEgMzAgMjAgMzAgMzEgMzEgMzAgMzAgMzEgMzAgMzEgMjAgMzAgMzEgMzEgMzEgMzAgMzAgMzEgMzA="},
-      {id:"4-3",label:"What possessive name is associated with the account?",answer:"Giovanni's",answers:["Giovanni's","Giovanni","Giovanni’s","Giovanni account","Giovanni's account","Account belonging to Giovanni","The account belongs to Giovanni"]}
+      {id:"3-1",label:"What is the first encrypted password?",answer:"3d397d9559d653381ee73bb348e2c8e4ad44e1c178f08090f2167a31b4ae64bc",}
+      {id:"3-2",label:"What is the second encrypted password?",answer:"72a2a3a7373e8129eb988c87e39ed0ec8102ad71aff3a4801ef5d7dde118ea43",}
+      {id:"3-3",label:"What image in the website has something hidden?",answer:"Giovanni image",answers:["Giovanni image","Image of Giovanni","Picture of Giovanni","Giovanni","A picture of Giovanni","The Giovanni picture","Giovanni's image"]},
+      {id:"3-4",label:"What did you find in the image?",answer:"Wordlist",answers:"Celadon Wordlist"}
     ]
   },
   5: {
@@ -190,7 +191,7 @@ const tasks = {
 };
 
 // Each task's full question set adds up to its difficulty value.
-const taskPoints = {1:50, 2:100, 3:50, 4:110, 5:100, 6:110};
+const taskPoints = {1:50, 2:50, 3:100, 4:110, 5:100, 6:110};
 const MAX_SCORE = Object.values(taskPoints).reduce((sum, value)=>sum+value, 0);
 
 let currentTask = 1;
@@ -250,8 +251,7 @@ function openTask(n){
   const resourceBox=document.getElementById("taskResources");
   resourceBox.innerHTML="";
   const taskResources = {
-    1: {title:"INTELLIGENCE FILE 02", url:"https://drive.google.com/file/d/1925KW7NKtGuE1T54k4bFN6jvGxOE1xY0/view?usp=sharing", label:"OPEN FILE"},
-    2: {title:"INTELLIGENCE FILE 03", url:"https://drive.google.com/file/d/1h-LQjRIcWLY4jL3qPN-IRndrVWctC4yq/view?usp=sharing", label:"OPEN FILE"}
+    1: {title:"INTELLIGENCE FILE 02", url:"https://challenger4146-create.github.io/Celadon-city/", label:"OPEN FILE"},
   };
   if(taskResources[n]){
     const r=taskResources[n];
