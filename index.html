@@ -319,8 +319,8 @@ function getScoreDetails(){
     });
 
     score += earned;
-    if(taskNumber===1 || taskNumber===3) medium += earned;
-    else if(taskNumber===2 || taskNumber===5) hard += earned;
+    if(taskNumber===1 || taskNumber===2) medium += earned;
+    else if(taskNumber===3 || taskNumber===5 || taskNumber===4) hard += earned;
     else ss += earned;
   });
 
